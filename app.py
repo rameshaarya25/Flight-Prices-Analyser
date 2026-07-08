@@ -1,12 +1,5 @@
 
 import os
-
-
-
-
-client = OpenAI(api_key=api_key)
-
-
 import streamlit as st
 import pandas as pd
 import plotly.express as px
