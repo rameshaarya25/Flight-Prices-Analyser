@@ -2,8 +2,7 @@
 import os
 
 
-api_key = os.getenv("OPENAI_API_KEY")
-print("API Key Loaded:", api_key is not None)
+
 
 client = OpenAI(api_key=api_key)
 
